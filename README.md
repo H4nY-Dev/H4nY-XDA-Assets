@@ -6,4 +6,4 @@ https://xdaforums.com/t/4813510/
 
 This repository hosts graphics only. It does not contain kernel sources, builds, release packages or diagnostic reports.
 
-Original banner files supplied by H4nY-Dev, stored without modification in `banners_v2/`.
+Updated H4nY banner graphics stored in `banners_v2/` as PNG files, preserving the original XDA image URLs and dimensions.
